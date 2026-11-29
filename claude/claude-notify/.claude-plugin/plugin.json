@@ -1,5 +1,5 @@
 {
   "name": "claude-notify",
-  "version": "0.2.0",
-  "description": "Dunst notification when a Claude Code session needs you"
+  "version": "0.3.0",
+  "description": "Dunst notification when a Claude Code session needs you, plus session state files for a widget"
 }

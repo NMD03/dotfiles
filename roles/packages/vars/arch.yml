@@ -12,3 +12,4 @@ pacman_packages:
 - obsidian
 - nss  # certutil, for certs/install.sh
 - pinentry  # PIN prompt for gpg (commit signing)
+- conky  # Claude widget (OS/Linux/CONFIG/conky)
