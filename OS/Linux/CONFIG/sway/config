@@ -296,7 +296,7 @@ exec firefox
 exec ~/.config/sway/scripts/launch.sh im.riot.Riot element-desktop --password-store=gnome-libsecret
 exec ~/.config/sway/scripts/launch.sh org.mozilla.Thunderbird thunderbird
 exec ~/.config/sway/scripts/launch.sh com.bitwarden.desktop bitwarden
-# Claude widget (sessions + usage), bottom right on the desktop.
+# Claude widget (sessions + usage), bottom left on the desktop.
 # Only where conky has Wayland support (Pleiades/Fedora); Ubuntu's conky is X11-only.
 exec sh -c 'conky -v 2>/dev/null | grep -q "Wayland:" && exec conky -c ~/.config/conky/claude.conf'
 # Focus $ws1 once the apps are placed
