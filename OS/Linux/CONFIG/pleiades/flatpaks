@@ -1,0 +1,9 @@
+# My Flatpaks: installed by install_pleiades_flatpak / pleiades-setup on Pleiades,
+# instead of the image's default list (/usr/share/pleiades/flatpaks).
+com.spotify.Client
+com.discordapp.Discord
+io.github.flattool.Warehouse
+com.bitwarden.desktop
+im.riot.Riot
+org.mozilla.Thunderbird
+io.podman_desktop.PodmanDesktop
