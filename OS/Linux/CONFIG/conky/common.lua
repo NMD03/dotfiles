@@ -25,6 +25,6 @@ return {
     -- `alignment`, no reserved space. (own_window = true + 'normal' is an
     -- ordinary window, 'desktop' sits under the wallpaper, hints are ignored.)
     own_window = false,
-    -- conky >= 1.22: colour with alpha (E6 = 90 % opaque)
-    own_window_colour = '#262624E6',
+    -- conky 8-digit colours are #AARRGGBB (opacity FIRST): E6 = 90 % opaque #262624
+    own_window_colour = '#E6262624',
 }
