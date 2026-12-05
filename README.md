@@ -249,4 +249,19 @@ Then create a new key and update `user.signingkey` in `HOME/dot-gitconfig`.
 - Add sway installation for ubuntu
 
 
+## Third-party assets
 
+### Wallpapers
+
+The wallpaper `pleiads_space.jpg` in `CONFIG/wallpapers/` is an AI-assisted
+adaptation of a third-party artwork and is licensed under
+CC BY-SA 4.0.
+
+See the following files for details:
+
+- [Attribution](CONFIG/wallpapers/ATTRIBUTION.md)
+- [License](CONFIG/wallpapers/LICENSE)
+
+This license applies specifically to the wallpaper and
+does not extend to independently developed configuration
+files or scripts in this repository.
