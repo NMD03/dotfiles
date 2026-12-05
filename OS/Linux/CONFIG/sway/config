@@ -266,6 +266,12 @@ bindsym $mod+Ctrl+Shift+Right move workspace to output right
 bindsym $mod+Ctrl+Shift+Up move workspace to output up
 bindsym $mod+Ctrl+Shift+Down move workspace to output down
 
+# Settings windows: audio (pavucontrol) and screens (wdisplays), small and floating
+for_window [app_id="(?i)pavucontrol"] floating enable, resize set 820 600, move position center
+for_window [app_id="(?i)wdisplays"] floating enable, resize set 960 640, move position center
+bindsym $mod+Shift+a exec pavucontrol
+bindsym $mod+Shift+d exec wdisplays
+
 # Custom Settings
 for_window [class=".*"] border none
 

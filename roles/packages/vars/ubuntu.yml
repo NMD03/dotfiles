@@ -22,3 +22,5 @@ cargo_packages:
 - kickoff
 - libnss3-tools  # certutil, for certs/install.sh
 - pinentry-gnome3  # PIN prompt for gpg (commit signing)
+- pavucontrol  # audio settings ($mod+Shift+a)
+- wdisplays  # screen arrangement ($mod+Shift+d)

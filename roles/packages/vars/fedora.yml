@@ -11,3 +11,5 @@ dnf_packages:
 - nss-tools  # certutil, for certs/install.sh
 - pinentry-gnome3  # PIN prompt for gpg (commit signing)
 - conky  # Claude widget (OS/Linux/CONFIG/conky)
+- pavucontrol  # audio settings ($mod+Shift+a)
+- wdisplays  # screen arrangement ($mod+Shift+d)
