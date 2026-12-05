@@ -61,7 +61,7 @@ for_window [class="(?i)bitwarden"] move to workspace $ws10
 # Default wallpaper (more resolutions are available in /usr/share/backgrounds/sway/)
 # output * bg /usr/share/backgrounds/sway/Sway_Wallpaper_Blue_1920x1080.png fill
 # output * bg /home/niclas/wallpaper/bsod_parody.jpg fill
-output * bg /home/niclas/wallpaper/pleiades_space.png fill
+output * bg /home/niclas/wallpaper/pleiades_space.jpg fill
 
 ### Input configuration
 #
@@ -296,9 +296,9 @@ exec firefox
 exec ~/.config/sway/scripts/launch.sh im.riot.Riot element-desktop --password-store=gnome-libsecret
 exec ~/.config/sway/scripts/launch.sh org.mozilla.Thunderbird thunderbird
 exec ~/.config/sway/scripts/launch.sh com.bitwarden.desktop bitwarden
-# Claude widget (sessions + usage), bottom left on the desktop.
-# Only where conky has Wayland support (Pleiades/Fedora); Ubuntu's conky is X11-only.
-exec sh -c 'conky -v 2>/dev/null | grep -q "Wayland:" && exec conky -c ~/.config/conky/claude.conf'
+# Desktop widgets: system (top left) and Claude sessions/usage (bottom left).
+# start.sh skips them where conky has no Wayland support (Ubuntu).
+exec ~/.config/conky/start.sh
 # Focus $ws1 once the apps are placed
 exec sh -c 'sleep 1; swaymsg workspace 1:term'
 
