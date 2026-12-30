@@ -15,7 +15,7 @@ fi
 alias ls="eza"
 alias ll="eza -lah"
 alias v="nvim"
-alias random="cd ~/random/"
+alias dbx="distrobox"
 
 # --- Autoload Commands ---
 autoload -U colors && colors
