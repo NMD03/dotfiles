@@ -304,7 +304,7 @@ exec ~/.config/sway/scripts/launch.sh org.mozilla.thunderbird_esr thunderbird
 exec ~/.config/sway/scripts/launch.sh com.bitwarden.desktop bitwarden
 # Desktop widgets: system (top left) and Claude sessions/usage (bottom left).
 # start.sh skips them where conky has no Wayland support (Ubuntu).
-exec ~/.config/conky/start.sh
+exec_always ~/.config/conky/start.sh
 # Focus $ws1 once the apps are placed
 exec sh -c 'sleep 1; swaymsg workspace 1:term'
 
